@@ -1,0 +1,36 @@
+/* MUST BE FIRST — DO NOT PUT ANYTHING ABOVE THIS LINE */
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap");
+
+/* Tailwind import */
+@import "tailwindcss";
+
+/* Root variables */
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+
+/* Body styles */
+body {
+  background: var(--background);
+  color: var(--foreground);
+}
+
+/* Inter font utility */
+.font-inter {
+  font-family: "Inter", sans-serif;
+}
